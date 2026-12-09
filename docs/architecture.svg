@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <rect width="1200" height="420" fill="#ffffff"/>
+  <text x="40" y="52" font-size="22" font-weight="600" fill="#0f172a">工作流：一条聊天记录的完整提取与结构化</text>
+  <text x="40" y="82" font-size="14" fill="#64748b">文本、语音、图片、链接、文件、合并转发，一样不落。</text>
+  <rect x="40" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="60" y="158" font-size="17" font-weight="600" fill="#0f172a">1  解密</text>
+  <text x="60" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">local database</text>
+  <text x="60" y="216" font-size="13" fill="#475569">读取本机微信数据库</text>
+  <text x="60" y="238" font-size="13" fill="#475569">密钥只在本机生成</text>
+  <rect x="330" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="350" y="158" font-size="17" font-weight="600" fill="#0f172a">2  提取</text>
+  <text x="350" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">all message types</text>
+  <text x="350" y="216" font-size="13" fill="#475569">文本 / 语音 / 图片 / 链接</text>
+  <text x="350" y="238" font-size="13" fill="#475569">文件 / 合并转发，一样不落</text>
+  <rect x="620" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="640" y="158" font-size="17" font-weight="600" fill="#0f172a">3  转写</text>
+  <text x="640" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">speech to text</text>
+  <text x="640" y="216" font-size="13" fill="#475569">语音消息转文本</text>
+  <text x="640" y="238" font-size="13" fill="#475569">图片按会话归档</text>
+  <rect x="910" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="930" y="158" font-size="17" font-weight="600" fill="#0f172a">4  分析</text>
+  <text x="930" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">structured output</text>
+  <text x="930" y="216" font-size="13" fill="#475569">按会话、联系人、时间组织</text>
+  <text x="930" y="238" font-size="13" fill="#475569">交给 Agent 做语义分析</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto">
+      <path d="M0,1 L8,5 L0,9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <line x1="282" y1="195" x2="324" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="572" y1="195" x2="614" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="862" y1="195" x2="904" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="310" width="1110" height="70" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="64" y="342" font-size="14" font-weight="600" fill="#0369a1">仅限本人设备与本人账号</text>
+  <text x="64" y="366" font-size="13" fill="#0c4a6e">他人通信不碰；仓库不含密钥与聊天数据。</text>
+</svg>

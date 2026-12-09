@@ -4,6 +4,13 @@
 
 **关键词**：微信聊天记录 · 聊天导出 · 消息分析 · 语音转写 · 图片归档 · 群聊分析 · 结构化提取 · 微信数据 · WeChat chat export · chat analysis · message extraction · AI agent skill
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![流程示意](docs/architecture.svg)
+
+> 流程示意：仅限本人设备与本人账号，仓库不含密钥与数据。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
